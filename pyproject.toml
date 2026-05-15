@@ -1,0 +1,8 @@
+[project]
+name = "signalguard-ai"
+version = "0.1.0"
+description = "Safety-first signal gate for autonomous AI agents"
+requires-python = ">=3.9"
+
+[project.scripts]
+signalguard = "signalguard.cli:main"
